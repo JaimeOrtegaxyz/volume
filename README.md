@@ -55,3 +55,7 @@ That builds it and drops the binary in `~/.local/bin/volume`. Make sure `~/.loca
 ```sh
 rm ~/.local/bin/volume
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
