@@ -153,6 +153,9 @@ static void show(int quiet, int raw) {
     printf("%s %s %3d%%  muted\n", icon, bar, level);
   else
     printf("%s %s %3d%%\n", icon, bar, level);
+
+  // Breathing room before the next prompt, only on a terminal.
+  if (isatty(STDOUT_FILENO)) putchar('\n');
 }
 
 int main(int argc, char **argv) {
