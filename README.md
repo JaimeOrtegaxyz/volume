@@ -1,10 +1,10 @@
 # volume
 
-I was working remote on my iMac and realized it was sitting at home chiming at an empty room every time Claude finished something. I just wanted to turn it down. From the terminal. That's it.
+I like that the computers in the studio play sounds every time Claude finishes something. Although sometimes I want to turn the volume down without going into the other room.
 
-The official answer is `osascript -e 'set volume output volume 10'`. Which works, sure, but that's a lot of words for "quieter please," and I'm never going to remember the one for unmuting. It's also weirdly slow, about half a second per call, because every one of them spins up a whole AppleScript runtime just to move a number.
+The official answer is `osascript -e 'set volume output volume 10'`. Which works, ofc, but that’s a lot of words to say “quieter, please,” and I’ll never remember those commands. Plus, it’s strangely slow because each one launches an entire AppleScript execution environment just to change a number.
 
-So this is a tiny C program that talks to CoreAudio directly. You type `volume 20` and it's at 20. Instantly.
+So here’s a little C program that communicates directly with CoreAudio. You type “volume 20,” and it stays at 20. Instantly. That's it.
 
 Yours to use if you fancy.
 
